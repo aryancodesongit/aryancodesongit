@@ -1,10 +1,16 @@
-# Hi there, I'm Aryan 👋
+# Hi, I am Aryan Dwivedi!
 
-🎓 B.Tech IT student @ IIIT Allahabad
-💻 Aspiring Software Developer
-🌱 Currently learning C, Python & Web Development
-👀 Interested in Open Source & Problem Solving
-📫 How to reach me: Just drop a message here on GitHub!
+## About Me
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024-28)
+- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
+- Interested in: Cybersecurity
+
+## Technical Skills
+| Category | Technologies |
+| --- | --- |
+| Languages | Python (Beginner), Bash / Shell Scripting |
+| Tools | Git, GitHub, Linux |
+| Currently Learning | Linux shell scripting, Git/GitHub workflows |
 
 ---
-⚡ Fun fact: I love turning ideas into code!
+⚡ Aspiring Cybersecurity Enthusiast | Turning ideas into code!
